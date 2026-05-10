@@ -1,0 +1,46 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and runtime state
+.env
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated exports and uploads
+exports/
+downloads/
+audio_uploads/
+tmp/
+temp/
+
+# Local audio/video artifacts
+*.wav
+*.mp3
+*.m4a
+*.webm
+*.ogg
+
+# Local DailyMed source dumps and generated retrieval indexes
+data/
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+
+# IDE metadata
+.idea/
